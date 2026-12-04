@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -q KoiWallpaper.zip -d src
+        run: unzip -q "KoiWallpaper (1).zip" -d src
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
